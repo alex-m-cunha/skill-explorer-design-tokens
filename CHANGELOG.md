@@ -2,6 +2,24 @@
 
 This file tracks meaningful public changes to the Skill Explorer Design Tokens documentation and token decisions.
 
+## Unreleased
+
+### Added
+
+- LMS activity icon library, with the current Video Lesson, Case Study, Reading, and Quiz mappings documented in the main design-system page, including inline SVG copy actions and the Nova SBE blue treatment.
+
+### Changed
+
+_No changes yet._
+
+### Fixed
+
+_No changes yet._
+
+### Removed
+
+_No changes yet._
+
 ## v1.0 — 2026-05-25
 
 ### Added
@@ -32,4 +50,3 @@ This file tracks meaningful public changes to the Skill Explorer Design Tokens d
 - Logos and images are documented as implementation assets, not core tokens.
 - Client or cohort customization should not change the underlying template structure or accessibility rules.
 - Future changes should be documented when they affect token values, naming, accessibility, template logic, or Brightspace implementation guidance.
-

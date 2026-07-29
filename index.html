@@ -560,6 +560,88 @@
       color: var(--color-placeholder-icon);
     }
 
+    .icon-type-title {
+      margin: 0 0 var(--space-4);
+      font-family: var(--font-functional);
+      font-size: var(--font-size-card-title);
+      font-weight: var(--font-weight-semibold);
+      line-height: var(--line-height-heading);
+    }
+
+    .icon-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .icon-specimen {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .icon-preview {
+      flex: 0 0 72px;
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--color-border-subtle);
+      border-radius: var(--radius-default);
+      background: var(--color-background-soft);
+    }
+
+    .icon-preview svg {
+      width: 44px;
+      height: 44px;
+      display: block;
+    }
+
+    .icon-details {
+      min-width: 0;
+    }
+
+    .icon-name {
+      margin: 0;
+      font-size: var(--font-size-body);
+      font-weight: var(--font-weight-semibold);
+      line-height: var(--line-height-heading);
+    }
+
+    .icon-file {
+      display: block;
+      margin-top: var(--space-1);
+      overflow-wrap: anywhere;
+      font-size: var(--font-size-caption);
+      color: var(--color-text-muted);
+    }
+
+    .icon-copy-button {
+      margin-top: var(--space-3);
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--color-text-link);
+      cursor: pointer;
+      font: inherit;
+      font-size: var(--font-size-caption);
+      font-weight: var(--font-weight-semibold);
+      text-align: left;
+      text-decoration: underline;
+      text-underline-offset: 0.16em;
+    }
+
+    .icon-copy-button:hover {
+      color: var(--color-text-link-hover);
+    }
+
+    .icon-copy-button:focus-visible {
+      border-radius: 2px;
+      outline: 2px solid var(--theme-color-primary-accessible);
+      outline-offset: 3px;
+    }
+
     .mock-banner,
     .mock-lms-cover {
       margin-bottom: var(--space-6);
@@ -895,6 +977,13 @@
         min-height: 180px;
       }
     }
+
+    @media (max-width: 360px) {
+      .icon-specimen {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
   </style>
 </head>
 
@@ -915,6 +1004,7 @@
           <a href="#tipografia">Tipografia</a>
           <a href="#theme">Client customization</a>
           <a href="#assets">Assets</a>
+          <a href="#icones-lms">Ícones LMS</a>
           <a href="#componentes">Elementos base</a>
           <a href="#botoes">Botões</a>
           <a href="#css">CSS</a>
@@ -1191,6 +1281,74 @@
           <li>PNG aceitável quando necessário</li>
         </ul>
       </article>
+    </section>
+
+    <section id="icones-lms" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Ícones por tipologia de atividade</h2>
+        <p class="section-description">Biblioteca visual dos ícones usados no resumo de conteúdos da homepage do Módulo no LMS.</p>
+      </div>
+
+      <div class="icon-type-group" aria-labelledby="icon-type-activities">
+        <h3 class="icon-type-title" id="icon-type-activities">Atividades</h3>
+        <div class="icon-grid">
+          <article class="card icon-specimen">
+            <div class="icon-preview">
+              <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+                <path fill="#009BD0" d="M320 112C434.9 112 528 205.1 528 320C528 434.9 434.9 528 320 528C205.1 528 112 434.9 112 320C112 205.1 205.1 112 320 112zM320 576C461.4 576 576 461.4 576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576zM276.5 211.5C269.1 207 259.8 206.8 252.2 211C244.6 215.2 240 223.3 240 232L240 408C240 416.7 244.7 424.7 252.3 428.9C259.9 433.1 269.1 433 276.6 428.4L420.6 340.4C427.7 336 432.1 328.3 432.1 319.9C432.1 311.5 427.7 303.8 420.6 299.4L276.6 211.4zM362 320L288 365.2L288 274.8L362 320z"/>
+              </svg>
+            </div>
+            <div class="icon-details">
+              <h4 class="icon-name">Vídeo Aula</h4>
+              <code class="icon-file">video-aula.svg</code>
+              <button class="icon-copy-button" type="button" data-copy-svg aria-label="Copiar SVG inline de Vídeo Aula" aria-live="polite">Copiar SVG inline</button>
+            </div>
+          </article>
+
+          <article class="card icon-specimen">
+            <div class="icon-preview">
+              <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+                <path fill="#009BD0" d="M80,216c0-13.3-10.7-24-24-24s-24,10.7-24,24v296c0,35.3,28.7,64,64,64h360c13.3,0,24-10.7,24-24s-10.7-24-24-24H96 c-8.8,0-16-7.2-16-16V216z"/>
+                <path fill="#009BD0" d="M281.35,196.2c-6.41,3.54-10.38,10.38-10.38,17.63V362.3c0,7.34,3.96,14.09,10.38,17.63c6.41,3.54,14.17,3.46,20.5-0.42 l121.47-74.23c5.99-3.71,9.7-10.21,9.7-17.29c0-7.09-3.71-13.58-9.7-17.29l-121.47-74.23c-6.24-3.8-14.09-3.96-20.5-0.42V196.2z"/>
+                <path fill="#009BD0" d="M512,96H192c-35.3,0-64,28.7-64,64v256c0,35.3,28.7,64,64,64h320c35.3,0,64-28.7,64-64V160C576,124.7,547.3,96,512,96z M528,416c0,8.8-7.2,16-16,16H192c-8.8,0-16-7.2-16-16V160c0-8.8,7.2-16,16-16h320c8.8,0,16,7.2,16,16V416z"/>
+              </svg>
+            </div>
+            <div class="icon-details">
+              <h4 class="icon-name">Case Study</h4>
+              <code class="icon-file">case-study.svg</code>
+              <button class="icon-copy-button" type="button" data-copy-svg aria-label="Copiar SVG inline de Case Study" aria-live="polite">Copiar SVG inline</button>
+            </div>
+          </article>
+
+          <article class="card icon-specimen">
+            <div class="icon-preview">
+              <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+                <path fill="#009BD0" d="M232 144C218.7 144 208 154.7 208 168L208 472C208 480.4 206.6 488.5 203.9 496L504 496C517.3 496 528 485.3 528 472L528 168C528 154.7 517.3 144 504 144L232 144zM136 544C96.2 544 64 511.8 64 472L64 176C64 162.7 74.7 152 88 152C101.3 152 112 162.7 112 176L112 472C112 485.3 122.7 496 136 496C149.3 496 160 485.3 160 472L160 168C160 128.2 192.2 96 232 96L504 96C543.8 96 576 128.2 576 168L576 472C576 511.8 543.8 544 504 544L136 544zM256 216C256 202.7 266.7 192 280 192L328 192C341.3 192 352 202.7 352 216L352 264C352 277.3 341.3 288 328 288L280 288C266.7 288 256 277.3 256 264L256 216zM408 240L456 240C469.3 240 480 250.7 480 264C480 277.3 469.3 288 456 288L408 288C394.7 288 384 277.3 384 264C384 250.7 394.7 240 408 240zM280 320L456 320C469.3 320 480 330.7 480 344C480 357.3 469.3 368 456 368L280 368C266.7 368 256 357.3 256 344C256 330.7 266.7 320 280 320zM280 400L456 400C469.3 400 480 410.7 480 424C480 437.3 469.3 448 456 448L280 448C266.7 448 256 437.3 256 424C256 410.7 266.7 400 280 400z"/>
+              </svg>
+            </div>
+            <div class="icon-details">
+              <h4 class="icon-name">Leitura</h4>
+              <code class="icon-file">leitura.svg</code>
+              <button class="icon-copy-button" type="button" data-copy-svg aria-label="Copiar SVG inline de Leitura" aria-live="polite">Copiar SVG inline</button>
+            </div>
+          </article>
+
+          <article class="card icon-specimen">
+            <div class="icon-preview">
+              <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+                <path fill="#009BD0" d="M197.8 100.3C208.7 107.9 211.3 122.9 203.7 133.7L147.7 213.7C143.6 219.5 137.2 223.2 130.1 223.8C123 224.4 116 222 111 217L71 177C61.7 167.6 61.7 152.4 71 143C80.3 133.6 95.6 133.7 105 143L124.8 162.8L164.4 106.2C172 95.3 187 92.7 197.8 100.3zM197.8 260.3C208.7 267.9 211.3 282.9 203.7 293.7L147.7 373.7C143.6 379.5 137.2 383.2 130.1 383.8C123 384.4 116 382 111 377L71 337C61.6 327.6 61.6 312.4 71 303.1C80.4 293.8 95.6 293.7 104.9 303.1L124.7 322.9L164.3 266.3C171.9 255.4 186.9 252.8 197.7 260.4zM288 160C288 142.3 302.3 128 320 128L544 128C561.7 128 576 142.3 576 160C576 177.7 561.7 192 544 192L320 192C302.3 192 288 177.7 288 160zM288 320C288 302.3 302.3 288 320 288L544 288C561.7 288 576 302.3 576 320C576 337.7 561.7 352 544 352L320 352C302.3 352 288 337.7 288 320zM224 480C224 462.3 238.3 448 256 448L544 448C561.7 448 576 462.3 576 480C576 497.7 561.7 512 544 512L256 512C238.3 512 224 497.7 224 480zM128 440C150.1 440 168 457.9 168 480C168 502.1 150.1 520 128 520C105.9 520 88 502.1 88 480C88 457.9 105.9 440 128 440z"/>
+              </svg>
+            </div>
+            <div class="icon-details">
+              <h4 class="icon-name">Quiz</h4>
+              <code class="icon-file">quiz.svg</code>
+              <button class="icon-copy-button" type="button" data-copy-svg aria-label="Copiar SVG inline de Quiz" aria-live="polite">Copiar SVG inline</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p class="caption">Os ícones são decorativos quando apresentados junto da designação textual da tipologia. Manter sempre um rótulo visível e não depender apenas da forma ou da cor.</p>
     </section>
 
     <section id="componentes" class="section">
@@ -1844,5 +2002,52 @@
 }</code></pre>
     </section>
   </main>
+  <script>
+    document.querySelectorAll("[data-copy-svg]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const svg = button.closest(".icon-specimen").querySelector(".icon-svg");
+        const copy = svg.cloneNode(true);
+
+        copy.removeAttribute("class");
+        copy.removeAttribute("aria-hidden");
+        copy.removeAttribute("focusable");
+
+        const markup = copy.outerHTML;
+        let copied = false;
+
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(markup);
+            copied = true;
+          } catch (error) {
+            copied = false;
+          }
+        }
+
+        if (!copied) {
+          const textarea = document.createElement("textarea");
+          textarea.value = markup;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.opacity = "0";
+          document.body.appendChild(textarea);
+          textarea.select();
+
+          try {
+            copied = document.execCommand("copy");
+          } catch (error) {
+            copied = false;
+          }
+
+          textarea.remove();
+        }
+
+        button.textContent = copied ? "SVG copiado" : "Não foi possível copiar";
+        window.setTimeout(() => {
+          button.textContent = "Copiar SVG inline";
+        }, 2000);
+      });
+    });
+  </script>
 </body>
 </html>

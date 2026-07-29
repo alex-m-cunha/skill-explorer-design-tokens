@@ -16,6 +16,7 @@ This documentation covers:
 - theme customization boundaries;
 - LMS cover image requirements;
 - Unit of Learning banner image requirements;
+- LMS activity icon library (`lms-assets/icons/`);
 - base page-template examples;
 - implementation-oriented CSS custom properties.
 
@@ -45,4 +46,3 @@ The main documentation file is:
 ```text
 index.html
 ```
-
